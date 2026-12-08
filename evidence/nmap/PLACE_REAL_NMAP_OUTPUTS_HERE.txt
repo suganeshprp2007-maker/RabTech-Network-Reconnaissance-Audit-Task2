@@ -1,0 +1,1 @@
+Run scripts/run_local_nmap.ps1 and keep genuine Nmap outputs here.
